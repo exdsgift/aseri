@@ -1,0 +1,135 @@
+{
+  "forecast_date": "2026-11-30",
+  "model_id": "aseri-timestral209m_c1",
+  "forecasts": [
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-11-24",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-11-30",
+        "input_sha256": "83e3acde710ddf4115f631f8d6b8e959461f3ed698ceb88925da8ed1e420f5a4"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-11-25",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-11-30",
+        "input_sha256": "7fe3f209b5c6dc71845051fb310921772b6abd17d60a6da8f4368f607a253cf4"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-11-26",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-11-30",
+        "input_sha256": "1c001e4f38f5ec56bc19d2ee84cb7911cdf1800ab23d174a48ba79f4f9c1cca0"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-11-27",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-11-30",
+        "input_sha256": "8d46080f54dada9844cbaf20babda72cfb85719d9b96bebebdadd28100f22ce2"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-11-28",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-11-30",
+        "input_sha256": "6ef97a41ae7611ad4a2e0397a2d1c0b8b2cd1fa59752e1a31c8f70debd487bc7"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-11-29",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-11-30",
+        "input_sha256": "c2e7d576540757abe7e8e12563971b1686c5b9555e845637f0005e9c53122451"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-11-30",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-11-30",
+        "input_sha256": "bc56d91ba008866463e7ad7d1849daeccc07f9cf0bc7cbcc7b0e64893e7cfd14"
+      }
+    },
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-11-29",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-11-30",
+        "input_sha256": "13cc4b093c2558825d695d2cac406fd8674b07e112dd28f4317275e18b4ee3f2"
+      }
+    },
+    {
+      "target": "ua_air_raid_hours",
+      "reference_date": "2026-11-29",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://raw.githubusercontent.com/Vadimkin/ukrainian-air-raid-sirens-dataset/main/datasets/volunteer_data_en.csv",
+        "as_of": "2026-11-30",
+        "input_sha256": "8d8aa96ace01e59e2596320aa132481794cc3a96fcb7da8893d5dd5add646ba1"
+      }
+    }
+  ],
+  "upstream": {
+    "gpr_daily": {
+      "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+      "sha256": "951d2185ae431149aafc05e33bd47b5109daacd0073f1b87f97bc557997c4748",
+      "last_modified": "Mon, 30 Nov 2026 15:01:41 GMT",
+      "etag": "\"6b0d8fd5-186d18\""
+    },
+    "wiki_ww3_views": {
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+      "sha256": "f42a5e20429e1c393553615f4fcaa6ab232f12e2388cf6d608a84b8c46584b5b"
+    },
+    "ua_air_raid_hours": {
+      "source_url": "https://raw.githubusercontent.com/Vadimkin/ukrainian-air-raid-sirens-dataset/main/datasets/volunteer_data_en.csv",
+      "sha256": "ca17462628e3676b392363654d7bc90c166ef419a25c43bf0e6efb1291b4fbf1",
+      "etag": "\"51c6c980fe985089925631cd9de28870d7259c2ade2e05f82f78dcc14b0803d2\"",
+      "freshness_cutoff": "2026-11-30T07:00:46Z"
+    }
+  },
+  "provenance": {
+    "model": {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "url": "https://huggingface.co/mistralai/Timestral-209M"
+    },
+    "inference": {
+      "package": "timestral",
+      "package_commit": "a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
+    },
+    "code": {
+      "commit": "41a61979acb481c11749a1cdf0efab42538bd5c6",
+      "run": "https://github.com/exdsgift/aseri/actions/runs/46505462365"
+    },
+    "generated_at": "2026-11-30T20:25:49Z",
+    "leakage_note": "Timestral's training-data cutoff is not published; backtests may be optimistic."
+  },
+  "files": {
+    "model-output/aseri-timestral209m_c1/2026-11-30-aseri-timestral209m_c1.csv": "996bdc9e5acc58ca90d68338f0a50c6347dcd5a57234b9ae956eb897db18615f",
+    "target-data/deltas/2026-11-30.csv": "6df9f075253886f453f0e509142cfbb76e0e37b5e19eb41d7a22c9af949d4c13"
+  }
+}
