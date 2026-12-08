@@ -1,0 +1,359 @@
+{
+  "forecast_date": "2026-12-08",
+  "model_id": "aseri-timestral209m_c1",
+  "forecasts": [
+    {
+      "target": "suez_transits",
+      "reference_date": "2026-11-30",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Suez+Canal%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "9dad375454f4b5b4e1f84411d71f3250ca741504117fbaa4a8c10bb9383d9b5a"
+      }
+    },
+    {
+      "target": "suez_transits",
+      "reference_date": "2026-12-01",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Suez+Canal%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "719dbd037cef2fb467b3822d168f02fbec41d075cdc13b02d9a7d121f3144537"
+      }
+    },
+    {
+      "target": "suez_transits",
+      "reference_date": "2026-12-02",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Suez+Canal%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "81e9ed500f54f1b7ad580d649470b894542d76296365cb4928f778c5578e682e"
+      }
+    },
+    {
+      "target": "suez_transits",
+      "reference_date": "2026-12-03",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Suez+Canal%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "448cf8594a0d0e1e4558bd5aeeffa639936363d5653448c3407b3f0a40e6872a"
+      }
+    },
+    {
+      "target": "suez_transits",
+      "reference_date": "2026-12-04",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Suez+Canal%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "cf6fe52243616be874f64888fffdc74f9545460a09b55a91ce02b69ad06514bd"
+      }
+    },
+    {
+      "target": "suez_transits",
+      "reference_date": "2026-12-05",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Suez+Canal%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "b07c3f191ce61044fc359afd010003aeb50392e1f06e1edb8efdec2e1a3e5bfc"
+      }
+    },
+    {
+      "target": "suez_transits",
+      "reference_date": "2026-12-06",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Suez+Canal%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "370d4d4d01d4f8aa9abb68515cedeb86c85c7e56caa6df0ac26b012e51452c22"
+      }
+    },
+    {
+      "target": "hormuz_transits",
+      "reference_date": "2026-11-30",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Strait+of+Hormuz%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "dabd7fe22c367e3d453bad412f7827f4bd22a4e9b3fd3599e0c31b1991976896"
+      }
+    },
+    {
+      "target": "hormuz_transits",
+      "reference_date": "2026-12-01",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Strait+of+Hormuz%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "251b3e4634ac09b116fbaab8c2b79f4757571aa7e01379131ec22cfbee0aa9e4"
+      }
+    },
+    {
+      "target": "hormuz_transits",
+      "reference_date": "2026-12-02",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Strait+of+Hormuz%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "cb1ad3629b74679ceecb5a238bf756d96186d7727e01a21072428f452d992433"
+      }
+    },
+    {
+      "target": "hormuz_transits",
+      "reference_date": "2026-12-03",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Strait+of+Hormuz%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "7ec60241edb50f3f7673b88d01a6be7abeb99eba5de5529e6792fe549df2d5d3"
+      }
+    },
+    {
+      "target": "hormuz_transits",
+      "reference_date": "2026-12-04",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Strait+of+Hormuz%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "692ae70b4a1592695a6ae5a84a81b39484a49e1523ff782410074b24deb1c39c"
+      }
+    },
+    {
+      "target": "hormuz_transits",
+      "reference_date": "2026-12-05",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Strait+of+Hormuz%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "7aee5df6ecb128b4f9b30e01615d49c7a8f6ef6c98a79cb733b7acf0f9ec8a78"
+      }
+    },
+    {
+      "target": "hormuz_transits",
+      "reference_date": "2026-12-06",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Strait+of+Hormuz%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "e0ebe568447de064993f11bffd0ec0858e2181d1de9008e17264051cc0582711"
+      }
+    },
+    {
+      "target": "bab_el_mandeb_transits",
+      "reference_date": "2026-11-30",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Bab+el-Mandeb+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "8dc7579afea0f19fee394996c1449b47b19f91afbbe0dfa7ca5f4a57bb8ec27f"
+      }
+    },
+    {
+      "target": "bab_el_mandeb_transits",
+      "reference_date": "2026-12-01",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Bab+el-Mandeb+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "700dafaf8d7b9818e216b494e6276ea01f9de4c424ed2c41a6730b82fb39c7d9"
+      }
+    },
+    {
+      "target": "bab_el_mandeb_transits",
+      "reference_date": "2026-12-02",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Bab+el-Mandeb+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "b6ead0a5863223e97a978787346f78fe553e65ff15defae54769aad0854e7380"
+      }
+    },
+    {
+      "target": "bab_el_mandeb_transits",
+      "reference_date": "2026-12-03",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Bab+el-Mandeb+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "7f00dc4607bb83c9ce02c5e8d9c2fc9108cedcc2274cb02cbe066faba7dc061e"
+      }
+    },
+    {
+      "target": "bab_el_mandeb_transits",
+      "reference_date": "2026-12-04",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Bab+el-Mandeb+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "ccf1e253f000eb3ca30fa1bfd7b8628812bed8fad2a8f126bf53d74f09334efd"
+      }
+    },
+    {
+      "target": "bab_el_mandeb_transits",
+      "reference_date": "2026-12-05",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Bab+el-Mandeb+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "07672858d86f5ddd7ea19fd6281f118fdad6a04add07a8c2721cf7f0a4ad8d02"
+      }
+    },
+    {
+      "target": "bab_el_mandeb_transits",
+      "reference_date": "2026-12-06",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Bab+el-Mandeb+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "7f6c78232d4c4372ecfcfe5494d3b5a663fd8570a800915cc3a74e70a584122a"
+      }
+    },
+    {
+      "target": "taiwan_strait_transits",
+      "reference_date": "2026-11-30",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Taiwan+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "a9ec693a23c4db034d403fd76ed301abce8d89de3c803592fc5f717dd6395d92"
+      }
+    },
+    {
+      "target": "taiwan_strait_transits",
+      "reference_date": "2026-12-01",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Taiwan+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "dfb9817df7160dd87ebdbf03deb4f6389852290ee46a1cab280800a9aebe937a"
+      }
+    },
+    {
+      "target": "taiwan_strait_transits",
+      "reference_date": "2026-12-02",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Taiwan+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "766224b6e4ce595ab2b7a98ea9e72b13a167b371fe58a31342f7c6ea51bbd3bd"
+      }
+    },
+    {
+      "target": "taiwan_strait_transits",
+      "reference_date": "2026-12-03",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Taiwan+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "dbc0a405bbc9bdee32ac7e86c5d8b591f93640b3601ab7dd096f3f643644c3da"
+      }
+    },
+    {
+      "target": "taiwan_strait_transits",
+      "reference_date": "2026-12-04",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Taiwan+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "1873f19d3340d7b4df2be2b8d2c2c3c4edc11c067df7a117b3d11793dbc105e0"
+      }
+    },
+    {
+      "target": "taiwan_strait_transits",
+      "reference_date": "2026-12-05",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Taiwan+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "6c04d8a5287c8cae13db97b7dacc19fff1eb18faa1607deb4c9efb6e54e04d56"
+      }
+    },
+    {
+      "target": "taiwan_strait_transits",
+      "reference_date": "2026-12-06",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Taiwan+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+        "as_of": "2026-12-08",
+        "input_sha256": "223c857c2dd05d46aa1b6202d26a605601bdad23a4f418d9e62933717b461e3a"
+      }
+    },
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-12-07",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-12-08",
+        "input_sha256": "eb73efca45a2604a2da7b312e08db6b2cddbd4aee8dae453e0809b8e0cbd58de"
+      }
+    },
+    {
+      "target": "ua_drones_downed_claimed",
+      "reference_date": "2026-12-08",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+        "as_of": "2026-12-08",
+        "input_sha256": "2531483b4b34b82bb341c0079a0ca59852ba10d27f24d6d8196be615d22cc5d7"
+      }
+    }
+  ],
+  "upstream": {
+    "suez_transits": {
+      "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Suez+Canal%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+      "sha256": "68fdeb1bc336abf012187ef545e47285ff1e001cff97f4d65a353e3966155394",
+      "data_last_edit_date": "2026-12-08T13:18:09Z"
+    },
+    "hormuz_transits": {
+      "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Strait+of+Hormuz%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+      "sha256": "ecf0c31aa71c183bf6d971417d720a4f18bb33f8c4815ee0cbc64a57209ad587",
+      "data_last_edit_date": "2026-12-08T13:18:09Z"
+    },
+    "bab_el_mandeb_transits": {
+      "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Bab+el-Mandeb+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+      "sha256": "60dbfe9dcd26ecd948ac3b1d5df99c26b5f8fc0aa9bad605f5ed5d60c819c9b1",
+      "data_last_edit_date": "2026-12-08T13:18:09Z"
+    },
+    "taiwan_strait_transits": {
+      "source_url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=portname%3D%27Taiwan+Strait%27&outFields=date%2Cn_total&orderByFields=date&f=json",
+      "sha256": "a45b6fe1ac0ee7848341102797922b3ec84acc3d0c340748e8e2301e098ce3dd",
+      "data_last_edit_date": "2026-12-08T13:18:09Z"
+    },
+    "wiki_ww3_views": {
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+      "sha256": "b18e3e449632e62c6e15527b39d15a0ac5f3f0b53e9000036a1e06a4b114f5c8"
+    },
+    "ua_drones_downed_claimed": {
+      "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+      "sha256": "1a4d3691c080034f184148f8949264c823cdcecd5b4210dece6c3db8ed0c66cf",
+      "etag": "\"feb0738a56fe5d2666049e8153a84054a5aa942d1d8e5fc6e35c472e06b99857\"",
+      "revisions": []
+    }
+  },
+  "provenance": {
+    "model": {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "url": "https://huggingface.co/mistralai/Timestral-209M"
+    },
+    "inference": {
+      "package": "timestral",
+      "package_commit": "a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
+    },
+    "code": {
+      "commit": "6bbd898fbabac03e804c718450298e954b069acf",
+      "run": "https://github.com/exdsgift/aseri/actions/runs/48144279354"
+    },
+    "generated_at": "2026-12-08T19:41:35Z",
+    "leakage_note": "Timestral's training-data cutoff is not published; backtests may be optimistic."
+  },
+  "files": {
+    "model-output/aseri-timestral209m_c1/2026-12-08-aseri-timestral209m_c1.csv": "4f9650ff11a5c36fe92a6b522f1db038fe7cc791f952155eab50cc1a0e928568",
+    "target-data/deltas/2026-12-08.csv": "c041e304826ff63ec26eee9e78ceaa419d00542a7cfa8fc9db2ea5df9d677520"
+  }
+}
