@@ -1,0 +1,79 @@
+{
+  "forecast_date": "2026-12-13",
+  "model_id": "aseri-timestral209m_c1",
+  "forecasts": [
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-12-11",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-12-13",
+        "input_sha256": "d781fefd8ab0d949e62edbd257ea2959ae19bcb85c9992e71aeb00f219f2b9d2"
+      }
+    },
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-12-12",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-12-13",
+        "input_sha256": "3ddbe2d0e4af7c93607c801d8d210e443866245eda7b6ab4a36c612304726607"
+      }
+    },
+    {
+      "target": "ua_drones_downed_claimed",
+      "reference_date": "2026-12-12",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+        "as_of": "2026-12-13",
+        "input_sha256": "183772708a35edbf6ad8184c1fdab7dcea50d3296e998f2e92003d60a499eb2f"
+      }
+    },
+    {
+      "target": "ua_drones_downed_claimed",
+      "reference_date": "2026-12-13",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+        "as_of": "2026-12-13",
+        "input_sha256": "8ab7e50b9522ffc875b60be83266fb48c48ff179278efd8536404e0054909134"
+      }
+    }
+  ],
+  "upstream": {
+    "wiki_ww3_views": {
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+      "sha256": "255aff269d92de7698262aba64fa44c3fdc44db51d8c34e5a86d8510b775a70f"
+    },
+    "ua_drones_downed_claimed": {
+      "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+      "sha256": "63ffbfb39f58069038e9e1e4afaf4286a1ae6deea759a9dc4bd6fea27a06feee",
+      "etag": "\"c46f2080c793a462795034b8bb249bdfd17a9562e2f7094b7b95ca2062f23a0c\"",
+      "revisions": []
+    }
+  },
+  "provenance": {
+    "model": {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "url": "https://huggingface.co/mistralai/Timestral-209M"
+    },
+    "inference": {
+      "package": "timestral",
+      "package_commit": "a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
+    },
+    "code": {
+      "commit": "6bbd898fbabac03e804c718450298e954b069acf",
+      "run": "https://github.com/exdsgift/aseri/actions/runs/49175637640"
+    },
+    "generated_at": "2026-12-13T23:02:05Z",
+    "leakage_note": "Timestral's training-data cutoff is not published; backtests may be optimistic."
+  },
+  "files": {
+    "model-output/aseri-timestral209m_c1/2026-12-13-aseri-timestral209m_c1.csv": "aec1f85f38ef733efecadaef27d4623e4de5206cddc17d5909c6efb4f233c888",
+    "target-data/deltas/2026-12-13.csv": "d7f7c30f349da3d05132ac8f40411ea2fa7cce8974f5e732bacd80fc17ab42f5"
+  }
+}
