@@ -1,0 +1,124 @@
+{
+  "forecast_date": "2026-12-17",
+  "model_id": "aseri-timestral209m_c1",
+  "forecasts": [
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-12-15",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-12-17",
+        "input_sha256": "f0294787efb2940c8dd4075501c310cd3a7909578603589da2d9f972bf2e00e6"
+      }
+    },
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-12-16",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-12-17",
+        "input_sha256": "66c8df8be96aeb6e3ff2ac267e932322b882dba6c7eaa49f0baf09443344a9ae"
+      }
+    },
+    {
+      "target": "brent_spot",
+      "reference_date": "2026-12-09",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+        "as_of": "2026-12-17",
+        "input_sha256": "36a8e0ebef4fee8433270094d27d09980ea9b390cc45d47bd40f4d957f3ed5f4"
+      }
+    },
+    {
+      "target": "brent_spot",
+      "reference_date": "2026-12-10",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+        "as_of": "2026-12-17",
+        "input_sha256": "aab2ab53ce5076cf4bf8a5ab5ea855693497d5aadf8e228fb2ddc8dcfd8ea568"
+      }
+    },
+    {
+      "target": "brent_spot",
+      "reference_date": "2026-12-11",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+        "as_of": "2026-12-17",
+        "input_sha256": "1122a4d18c648e9e37170ea5cb237e7b0d5619c3850e643d0d544a3609f39b45"
+      }
+    },
+    {
+      "target": "brent_spot",
+      "reference_date": "2026-12-14",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+        "as_of": "2026-12-17",
+        "input_sha256": "238f01df6bcc10d39a958434d0cb508e1738324b488fe5887c0bd04189fdbf16"
+      }
+    },
+    {
+      "target": "brent_spot",
+      "reference_date": "2026-12-15",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+        "as_of": "2026-12-17",
+        "input_sha256": "5fb7ffeb424d06007a0059f728f8b9cfbb966530f3d04923d2421f4c0d078991"
+      }
+    },
+    {
+      "target": "ua_drones_downed_claimed",
+      "reference_date": "2026-12-16",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+        "as_of": "2026-12-17",
+        "input_sha256": "aa98d36ff5e738c8d783489db3cee9541287f483f0e0850691dccadb1b740f09"
+      }
+    }
+  ],
+  "upstream": {
+    "wiki_ww3_views": {
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+      "sha256": "0cd169dfde40971771f6f9e5c0ff0d16ada9a756fa0472ac46d29ac06d828c3c"
+    },
+    "brent_spot": {
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
+      "sha256": "b16b23733576dc65c71df36efd207561e9fdab89d0a0041780a59be987b4ba66",
+      "last_modified": "Wed, 16 Dec 2026 20:35:32 GMT"
+    },
+    "ua_drones_downed_claimed": {
+      "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+      "sha256": "3ab8d74853f9fdd7047dae6584f948bcc6b16531306cc6572110bdadb4d0c585",
+      "etag": "\"7a10ca853bb962561cf30064d0c1fc8d6393f42dccc5f7ea573ee9ae0db179aa\"",
+      "revisions": []
+    }
+  },
+  "provenance": {
+    "model": {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "url": "https://huggingface.co/mistralai/Timestral-209M"
+    },
+    "inference": {
+      "package": "timestral",
+      "package_commit": "a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
+    },
+    "code": {
+      "commit": "6bbd898fbabac03e804c718450298e954b069acf",
+      "run": "https://github.com/exdsgift/aseri/actions/runs/50075993045"
+    },
+    "generated_at": "2026-12-17T14:33:35Z",
+    "leakage_note": "Timestral's training-data cutoff is not published; backtests may be optimistic."
+  },
+  "files": {
+    "model-output/aseri-timestral209m_c1/2026-12-17-aseri-timestral209m_c1.csv": "a0114aebd89e43fa24f68fa00a0056927da390d3a0200be914ad2549539a1200",
+    "target-data/deltas/2026-12-17.csv": "2b0167135ba55cccbd5a96f522850c2d85fb309051fb07901fd67255128c0565"
+  }
+}
