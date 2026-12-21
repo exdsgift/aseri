@@ -1,0 +1,135 @@
+{
+  "forecast_date": "2026-12-21",
+  "model_id": "aseri-timestral209m_c1",
+  "forecasts": [
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-12-15",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-12-21",
+        "input_sha256": "2af4301bfb1ba39ecaa19b7414e1a9bbb8a4aa49abf4ba357dfe70fd986d4523"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-12-16",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-12-21",
+        "input_sha256": "312f1f5c60e0553fb4cddfa37155e451f0a0ec3a45e915daa56395f6788e9906"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-12-17",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-12-21",
+        "input_sha256": "19e8367dab73b3ad5876657b05e6c39a74a83f6e3603e48c72d8bfa91465a3cd"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-12-18",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-12-21",
+        "input_sha256": "fec9dcaee41e5628fbaff8b66b2a906f161a0d6703fd6628a6e74bd449e48577"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-12-19",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-12-21",
+        "input_sha256": "e06e0b7c515313627c41dc1491b137e8a51c8e08a4f7c15601d6dc4d73efa155"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-12-20",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-12-21",
+        "input_sha256": "de5931ee548d8cf7ae83140352c50a21806ba308d538d94b99d14c1e3de34ffb"
+      }
+    },
+    {
+      "target": "gpr_daily",
+      "reference_date": "2026-12-21",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+        "as_of": "2026-12-21",
+        "input_sha256": "583ed5a195d56c3453e5047d07ea4135abb58bcae031b346abf9a12f79146554"
+      }
+    },
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-12-20",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-12-21",
+        "input_sha256": "31120becf9119a762c6720defe14230d30a23204da57ee404f505a90ac88b8dc"
+      }
+    },
+    {
+      "target": "ua_drones_downed_claimed",
+      "reference_date": "2026-12-21",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+        "as_of": "2026-12-21",
+        "input_sha256": "9ed32af56ff538055364f64a74ece68da89b402c33cf37dbc8401aa728fca1ce"
+      }
+    }
+  ],
+  "upstream": {
+    "gpr_daily": {
+      "source_url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.dta",
+      "sha256": "97073a278823f08b1ef248bfb9fc715576424990ac33d4461b79a88bdf1a2f41",
+      "last_modified": "Mon, 21 Dec 2026 16:13:52 GMT",
+      "etag": "\"6b295040-1875a0\""
+    },
+    "wiki_ww3_views": {
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+      "sha256": "b3812241f62a1109f5ad0252e0de509ebdd7a4cd3ad9661da63b896f9e3e1949"
+    },
+    "ua_drones_downed_claimed": {
+      "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+      "sha256": "318077b4e1a36a9dc4c8e8166cdd6ee14319f96f1038450eccd8691767cfa121",
+      "etag": "\"d61490ec587eadba2beb6ea3ee772149de84f900adeeb05441c40d46fad44269\"",
+      "revisions": []
+    }
+  },
+  "provenance": {
+    "model": {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "url": "https://huggingface.co/mistralai/Timestral-209M"
+    },
+    "inference": {
+      "package": "timestral",
+      "package_commit": "a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
+    },
+    "code": {
+      "commit": "6bbd898fbabac03e804c718450298e954b069acf",
+      "run": "https://github.com/exdsgift/aseri/actions/runs/50852136939"
+    },
+    "generated_at": "2026-12-21T17:01:36Z",
+    "leakage_note": "Timestral's training-data cutoff is not published; backtests may be optimistic."
+  },
+  "files": {
+    "model-output/aseri-timestral209m_c1/2026-12-21-aseri-timestral209m_c1.csv": "a5015df23c013df047fc4b1b999c710d84e8846639298c6cd3ac290f8b42c1c6",
+    "target-data/deltas/2026-12-21.csv": "27e6bff9971cc45d9bd1fe3079330ff642e697bbede38f25204f0a49cf7141a1"
+  }
+}
