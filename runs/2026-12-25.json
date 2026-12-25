@@ -1,0 +1,43 @@
+{
+  "forecast_date": "2026-12-25",
+  "model_id": "aseri-timestral209m_c1",
+  "forecasts": [
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-12-24",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-12-25",
+        "input_sha256": "d948e68451cedd2a34f00e975128df429062bfbbca1ff038e620420a5c1d79df"
+      }
+    }
+  ],
+  "upstream": {
+    "wiki_ww3_views": {
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+      "sha256": "89e047a1d9ff06dce7c69cc4d0fdcb2c5085273fa81b60b8f16cef86e10295e8"
+    }
+  },
+  "provenance": {
+    "model": {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "url": "https://huggingface.co/mistralai/Timestral-209M"
+    },
+    "inference": {
+      "package": "timestral",
+      "package_commit": "a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
+    },
+    "code": {
+      "commit": "6bbd898fbabac03e804c718450298e954b069acf",
+      "run": "https://github.com/exdsgift/aseri/actions/runs/51802971608"
+    },
+    "generated_at": "2026-12-25T14:59:53Z",
+    "leakage_note": "Timestral's training-data cutoff is not published; backtests may be optimistic."
+  },
+  "files": {
+    "model-output/aseri-timestral209m_c1/2026-12-25-aseri-timestral209m_c1.csv": "787e6774fafb5b46c02ea15145644ae8e7e7d9ad99eb626f2575f4867cb95269",
+    "target-data/deltas/2026-12-25.csv": "a5b3d7ba9be87d13aba4b5ed1aa319ec7e144a759060b812beab351d86cde349"
+  }
+}
