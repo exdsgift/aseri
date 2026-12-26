@@ -1,0 +1,69 @@
+{
+  "forecast_date": "2026-12-26",
+  "model_id": "aseri-timestral209m_c1",
+  "forecasts": [
+    {
+      "target": "wiki_ww3_views",
+      "reference_date": "2026-12-25",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+        "as_of": "2026-12-26",
+        "input_sha256": "31e7e8674610395e0181acd9fdf84a3f46dff9d7a87fb0610b3d67a264011491"
+      }
+    },
+    {
+      "target": "ua_drones_downed_claimed",
+      "reference_date": "2026-12-25",
+      "forecast_mode": "retrospective",
+      "data": {
+        "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+        "as_of": "2026-12-26",
+        "input_sha256": "1e45652f231e20db8df570671f0a63fa5846ccf84426ba0d1e1d70e5c7242a38"
+      }
+    },
+    {
+      "target": "ua_drones_downed_claimed",
+      "reference_date": "2026-12-26",
+      "forecast_mode": "live",
+      "data": {
+        "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+        "as_of": "2026-12-26",
+        "input_sha256": "cda4f8b4b72b7874fa397f4546a3a2af59cbf31de458f2d5606267104d2afbcd"
+      }
+    }
+  ],
+  "upstream": {
+    "wiki_ww3_views": {
+      "source_url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/World_War_III/daily/20150701/20991231",
+      "sha256": "3433a376d09595c69ee07c64d389ac17028d92d37870a4e0e935e7d9ae31fd1a"
+    },
+    "ua_drones_downed_claimed": {
+      "source_url": "https://raw.githubusercontent.com/PetroIvaniuk/2022-Ukraine-Russia-War-Dataset/main/data/russia_losses_equipment.json",
+      "sha256": "de05546dc5008427bf984abf752c8a3b3ab7a668b6059b9c74e5458351da4358",
+      "etag": "\"df49c186613425caba8f37a8bdb8ffa2dc5867dca2b2704ba14115fa13c49727\"",
+      "revisions": []
+    }
+  },
+  "provenance": {
+    "model": {
+      "id": "mistralai/Timestral-209M",
+      "revision": "9874d252ab0aae16f7f7c999f98f98d6ad7d8365",
+      "url": "https://huggingface.co/mistralai/Timestral-209M"
+    },
+    "inference": {
+      "package": "timestral",
+      "package_commit": "a534bdbd244d64f3d9d743f46c7bf6fc330ed4ff"
+    },
+    "code": {
+      "commit": "6bbd898fbabac03e804c718450298e954b069acf",
+      "run": "https://github.com/exdsgift/aseri/actions/runs/51960036750"
+    },
+    "generated_at": "2026-12-26T14:23:16Z",
+    "leakage_note": "Timestral's training-data cutoff is not published; backtests may be optimistic."
+  },
+  "files": {
+    "model-output/aseri-timestral209m_c1/2026-12-26-aseri-timestral209m_c1.csv": "5d0aa8afbeb423aa8393d3b864a6e34a8440cca8caf99581e593d1cc5605cf60",
+    "target-data/deltas/2026-12-26.csv": "890d6c3dacde58663a44a5cc002463702386afdc8c57cd8fbc63a96009c911dd"
+  }
+}
